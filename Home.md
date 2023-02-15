@@ -1,6 +1,6 @@
 Select a keyword that you and another party have agreed upon
 
-![image](https://user-images.githubusercontent.com/111338740/218902307-0df885ab-8491-4770-adf6-45851f44c662.png)
+![image](https://user-images.githubusercontent.com/111338740/218905125-eadcb9bc-e249-48c4-9e81-cd8826f0d764.png)
 
 Type of paste any UTF8 multilingual text and Convert it to an image
 
