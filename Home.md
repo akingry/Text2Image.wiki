@@ -2,7 +2,7 @@ Select a keyword that you and another party have agreed upon
 
 ![image](https://user-images.githubusercontent.com/111338740/218905125-eadcb9bc-e249-48c4-9e81-cd8826f0d764.png)
 
-Type of paste any UTF8 multilingual text and Convert it to an image
+Type or paste any UTF8 multilingual text and convert it to an image
 
 ![image](https://user-images.githubusercontent.com/111338740/218902567-e5ac1a14-5d7f-42dd-92a0-5ef2ea8ac379.png)
 
